@@ -1,0 +1,18 @@
+Terraform Standards
+
+1. Use remote state storage.
+
+2. Enable state locking.
+
+3. Separate environments:
+   - dev
+   - qa
+   - prod
+
+4. Avoid hardcoded credentials.
+
+5. Use reusable modules.
+
+6. Tag all resources.
+
+7. Use least privilege IAM policies.

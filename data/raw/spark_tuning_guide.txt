@@ -1,0 +1,17 @@
+Spark Performance Best Practices
+
+1. Avoid excessive shuffles.
+
+2. Use partition pruning.
+
+3. Prefer Parquet over CSV.
+
+4. Cache frequently reused datasets.
+
+5. Tune executor memory.
+
+6. Monitor skewed partitions.
+
+7. Use broadcast joins when one table is small.
+
+8. Enable Adaptive Query Execution.

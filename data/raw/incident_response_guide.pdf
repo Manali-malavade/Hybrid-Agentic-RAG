@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R>> >> /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 581 >>
+stream
+BT
+/F1 12 Tf
+72 750 Td
+(Severity Definitions) Tj
+T*
+() Tj
+T*
+(SEV1) Tj
+T*
+(Business critical outage.) Tj
+T*
+(Response required within 15 minutes.) Tj
+T*
+() Tj
+T*
+(SEV2) Tj
+T*
+(Major functionality affected.) Tj
+T*
+(Response required within 1 hour.) Tj
+T*
+() Tj
+T*
+(SEV3) Tj
+T*
+(Minor degradation.) Tj
+T*
+(Response required within 4 hours.) Tj
+T*
+() Tj
+T*
+(Incident Workflow) Tj
+T*
+() Tj
+T*
+(1. Create incident ticket.) Tj
+T*
+(2. Notify incident commander.) Tj
+T*
+(3. Gather logs.) Tj
+T*
+(4. Identify root cause.) Tj
+T*
+(5. Implement mitigation.) Tj
+T*
+(6. Publish postmortem.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000240 00000 n 
+0000000310 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+942
+
+%%EOF
